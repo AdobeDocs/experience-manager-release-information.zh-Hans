@@ -23,9 +23,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: a01f70f8731cff20868384e1448c6c13a8f2869c
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '17500'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # AEM [!DNL Forms] 发行版 {#aem-forms-releases}
 
@@ -115,7 +115,7 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
             </a>
           </li>
         </ul>
-        <strong style="display:block; margin:10px 0;">Forms Designer 64位完整安装程序(LTS 3)</strong>
+        <strong style="display:block; margin:10px 0;">Forms Designer 64 位完整安装程序 (LTS 3)</strong>
         <ul>
           <li>
             <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/english/aemforms_designer_6_6_0_wwe_win.zip">
@@ -129,12 +129,12 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
           </li>
           <li>
             <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/german/aemforms_designer_6_6_0_d_win.zip">
-              德语安装程序
+              德语安装程序
             </a>
           </li>
           <li>
             <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/designer-full-installer/japanese/aemforms_designer_6_6_0_j_win.zip">
-              日语安装程序
+              日语安装程序
             </a>
           </li>
           <li>
@@ -195,19 +195,19 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
       <td>2026 年 2 月 19 日</td>
       <td>
         <a href="https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65-lts/content/release-notes/release-notes">
-          AEM 6.5 LTS Forms 服务包 2 
+          AEM 6.5 LTS Forms 服务包 2
         </a>
       </td>
       <td>
         <a href="https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65-lts/content/release-notes/release-notes">
-          AEM 6.5 LTS Forms 服务包 2 
+          AEM 6.5 LTS Forms 服务包 2
         </a>
       </td>
       <td>
         <b style="display:block; margin:10px 0;">JEE 上的 AEM Forms 6.5 LTS SP2 安装程序</b>
         <ul>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20260327-1-12345/jboss/aemforms_server_6_6_0_jboss_all_win.zip">用于 JBoss EAP 和 Microsoft Windows 的 Experience Manager 6.5 LTS SP2 Forms 安装程序</a></li>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20260327-1-12345/jboss/aemforms_server_6_6_0_jboss_all_unix.tar.gz">用于 JBoss EAP 和 Linux 的 Experience Manager 6.5 LTS SP2 Forms 安装程序
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20260327-1-12345/jboss/aemforms_server_6_6_0_jboss_all_win.zip">适用于 JBoss EAP 和 Microsoft Windows 的 Experience Manager 6.5 LTS SP2 Forms 安装程序</a></li>
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20260327-1-12345/jboss/aemforms_server_6_6_0_jboss_all_unix.tar.gz">适用于 JBoss EAP 和 Linux 的 Experience Manager 6.5 LTS SP2 Forms 安装程序
 </a></li>
 <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/adobe-aemfd-linux-pkg-6.1.206.zip">适用于 Linux® 的 AEM Forms 6.5 LTS SP2 附加组件</a></li>
           <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/adobe-aemfd-win-pkg-6.1.206.zip">适用于 Windows 的 AEM Forms 6.5 LTS SP2 附加组件</a></li>
@@ -232,8 +232,8 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
       <td>
         <b style="display:block; margin:10px 0;">JEE 上的 AEM Forms 6.5 LTS 安装程序</b>
         <ul>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20251218-2-12345/jboss/aemforms_server_6_6_0_jboss_all_unix.tar.gz">用于 JBoss EAP 和 Linux 的 Experience Manager 6.5.1.LTS Forms 安装程序</a></li>
-          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20251218-2-12345/jboss/aemforms_server_6_6_0_jboss_all_win.zip">用于 JBoss EAP 和 Microsoft Windows 的 Experience Manager 6.5.1.LTS Forms 安装程序
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20251218-2-12345/jboss/aemforms_server_6_6_0_jboss_all_unix.tar.gz">适用于 JBoss EAP 和 Linux 的 Experience Manager 6.5.1.LTS Forms 安装程序</a></li>
+          <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/full-installer/6-6-0-20251218-2-12345/jboss/aemforms_server_6_6_0_jboss_all_win.zip">适用于 JBoss EAP 和 Microsoft Windows 的 Experience Manager 6.5.1.LTS Forms 安装程序
 </a></li>
         </ul>
       </td>
@@ -309,10 +309,10 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
       <td><strong>内部版本</strong></td>
     </tr>
     <tr>
-      <td>2026年11月25日</td>
+      <td>2026 年 11 月 25 日</td>
       <td>
         <a href="https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/release-notes/release-notes">
-          适用于AEM 6.5.26.0的AEM 6.5 Forms Service Pack 26 Forms附加组件包
+          适用于 AEM 6.5.26.0 的 AEM 6.5 Forms 服务包 26 Forms 附加组件包
         </a>
       </td>
       <td>
@@ -336,7 +336,7 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
           <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/fd/aemforms-6-5-0-136/websphere/adobe-aem-forms-jee-service-pack-6.5.26.0-windows-websphere.zip">WebSphere® Windows</a></li>
           <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/fd/aemforms-6-5-0-136/websphere/adobe-aem-forms-jee-service-pack-6.5.26.0-linux-websphere.gz">WebSphere® Linux®</a></li>
         </ul>
-        <p>兼容包和Workbench未在SP26中发布。</p>
+        <p>兼容包和 Workbench 未在 SP26 中发布。</p>
         <b style="display:block; margin:10px 0;">SDK</b>
         <ul>
           <li><a href="https://repo1.maven.org/maven2/com/adobe/aemfd/aemfd-client-sdk/6.0.1540/">AEM Forms 客户端 SDK</a></li>
@@ -351,9 +351,9 @@ The following list contains all the AEM [!DNL Forms] add-in packages released un
         </ul>
       </td>
       <td>
-        <p>AEM Forms OSGi修补程序安装程序：6.0.1540</p>
-        <p>AEM Forms JEE修补程序安装程序：6-5-0-136</p>
-        <p>AEM Forms客户端SDK：6.0.1540</p>
+        <p>AEM Forms OSGi 补丁安装程序：6.0.1540</p>
+        <p>AEM Forms JEE 补丁安装程序：6-5-0-136</p>
+        <p>AEM Forms 客户端 SDK：6.0.1540</p>
       </td>
     </tr>
     <tr>
